@@ -1,18 +1,16 @@
-# Parcial 2 - Mini-Red Social
+# Mini-Red Social
 
-## Desarrollo de Software - Trabajo Práctico
+## Desarrollo de Software
 
 **Universidad:** Universidad Tecnológica Nacional  
 **Materia:** Desarrollo de Software  
 **Alumno:** Bruno Santini
-**Legajo:** 87019  
-**Fecha de Entrega:** 17/11/2025
 
 ---
 
 ## Resumen Ejecutivo
 
-Este proyecto implementa una **Mini-Red Social** como solución integral para el Parcial 2 de la materia Desarrollo de Software. La aplicación consiste en un sistema distribuido compuesto por una API RESTful (Backend) desarrollada en Node.js y una Single Page Application (SPA) Frontend desarrollada en React, que permite la gestión completa de usuarios, publicaciones y comentarios en un entorno web moderno y responsivo.
+Este proyecto implementa una **Mini-Red Social**. La aplicación consiste en un sistema distribuido compuesto por una API RESTful (Backend) desarrollada en Node.js y una Single Page Application (SPA) Frontend desarrollada en React, que permite la gestión completa de usuarios, publicaciones y comentarios en un entorno web moderno y responsivo.
 
 ## Objetivos del Proyecto
 
@@ -60,7 +58,7 @@ Desarrollar una aplicación web de red social que demuestre el dominio de tecnol
 ## Estructura del Proyecto
 
 ```
-PARCIAL2_DDS/
+Mini-redsolcial/
 ├── backend/
 │   ├── src/
 │   │   ├── models/          # Modelos de datos (Sequelize)
